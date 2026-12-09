@@ -1,0 +1,28 @@
+name: ci-pr-gate
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  ci-pr-gate:
+    name: ci-pr-gate
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Build Apple Silicon NEON + SHA-256 binary and run ModelReceipt unit tests
+        run: |
+          make
+          python3 -B -W error -m unittest discover -s tests -v
