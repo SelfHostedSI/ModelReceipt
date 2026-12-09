@@ -1,0 +1,16 @@
+# Build output
+build/
+*.dSYM/
+*.o
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
+# Local receipts you generate while trying the tool
+receipt*.json

@@ -1,0 +1,9 @@
+ModelReceipt
+Copyright 2026 Steven Kramp (@SelfHostedSI)
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+ModelReceipt has no third-party code and no runtime dependencies beyond the C library of your system. It reads files in the
+safetensors layout (https://github.com/huggingface/safetensors, Apache License 2.0); the format is described there, no code
+from that project is included. Apple, Apple silicon and ARM are trademarks of their owners and are mentioned for
+compatibility only. The tests optionally compare against NumPy if it is installed (not included, not required).
